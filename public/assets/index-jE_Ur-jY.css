@@ -110,3 +110,13 @@ main.software h1,.desk dialog .titulo{font-size:22px;font-weight:600;letter-spac
 .desk .guide span:before{width:10px;height:10px}.desk .planner h2{font-size:18px}
 }
 @media(max-width:360px){.desk .tools select{flex-basis:100%}.desk .turn{width:100%}.desk .turn button{flex:1;display:flex;align-items:center;justify-content:center}}
+
+/* Portada a pantalla completa, descontando la cabecera de 5rem. */
+main > section:first-child > img[fetchpriority="high"] {
+  height: calc(100vh - 5rem);
+  height: calc(100dvh - 5rem);
+  min-height: 600px;
+}
+@media (min-width: 48rem) {
+  main > section:first-child > img[fetchpriority="high"] { min-height: 560px; }
+}
